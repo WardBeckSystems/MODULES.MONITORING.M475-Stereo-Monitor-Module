@@ -16,6 +16,8 @@ Ward-Beck Systems M475, 1977|10. Wiki page: [M475 on WBSps.ca](https://wardbecks
 
 **On the WBSps forum (2006|39 - 2014|47):** [13 topics](FORUM.md): what owners and technicians said about it.
 
+**For sale:** [2 listings](LISTINGS/README.md) seen on eBay, Reverb and Facebook Marketplace: pictures at full size, price, place and date.
+
 ## Specifications
 
 From the technical data sheet: [1978 - M475 - Monitor Module.pdf](MANUALS/1978%20-%20M475%20-%20Monitor%20Module.pdf) page 5 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
